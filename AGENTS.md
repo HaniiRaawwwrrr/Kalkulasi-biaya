@@ -17,8 +17,15 @@ Setiap kali menerima perintah pertama dalam sebuah sesi, sebelum melakukan apa p
 1. Baca file ini (`AGENTS.md`) sampai selesai.
 2. Baca [docs/MASTER_PLAN.md](docs/MASTER_PLAN.md) untuk mengetahui tahapan dan progres.
 3. Baca [docs/WORKLOG.md](docs/WORKLOG.md) bagian paling atas untuk mengetahui pekerjaan terakhir.
+4. Untuk pekerjaan fitur, baca juga kebutuhan produk di
+   [docs/usulan-aplikasi.md](docs/usulan-aplikasi.md) dan plan tahap terkait di
+   `docs/superpowers/plans/`.
 
-Agen tidak boleh mulai mengubah file sebelum ketiga langkah ini selesai.
+Agen tidak boleh mulai mengubah file sebelum langkah-langkah ini selesai.
+
+Catatan: jangan menjalankan `php artisan boost:install` atau alat lain yang menimpa
+`AGENTS.md`/`CLAUDE.md`. Skeleton Laravel 13 membawa `AGENTS.md` bawaan yang
+meminta pemasangan Laravel Boost; file itu sengaja dibuang (lihat WORKLOG 2026-11-30).
 
 ---
 
