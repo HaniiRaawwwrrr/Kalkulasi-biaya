@@ -19,6 +19,23 @@ Format entri:
 
 ---
 
+## 2026-11-30 — Sinkronisasi pertama ke GitHub
+
+- **Agen:** Claude Code (Opus 5.5)
+- **Permintaan user:** User sudah mengundang `MuBiinnz` sebagai collaborator;
+  masukkan semua file ke repo.
+- **Yang dikerjakan:**
+  - Memastikan izin `MuBiinnz` sekarang `WRITE` dan repo masih kosong.
+  - Push bootstrap `main` (commit `19fab65`, `6d6e2e0`) sesuai pengecualian
+    bootstrap di AGENTS.md.
+  - Memperbarui WORKLOG dan MASTER_PLAN lewat branch `docs/sinkronisasi-github`
+    dan PR (alur penuh Aturan 3 untuk pertama kali).
+- **File:** `docs/WORKLOG.md`, `docs/MASTER_PLAN.md`
+- **Status git:** `main` ter-push; perubahan ini masuk lewat PR lalu di-merge.
+- **Tahap master plan:** Tahap 1 — selesai.
+
+---
+
 ## 2026-11-30 — Percobaan push ke repo GitHub
 
 - **Agen:** Claude Code (Opus 5.5)

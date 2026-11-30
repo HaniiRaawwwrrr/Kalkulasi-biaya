@@ -9,7 +9,7 @@ Status: ✅ selesai · 🔄 berjalan · ⏳ belum
 
 | No | Tahap | Status | Catatan |
 | -- | ----- | ------ | ------- |
-| 1 | Fondasi aturan agen & dokumentasi | ✅ | AGENTS.md, CLAUDE.md, MASTER_PLAN, WORKLOG |
+| 1 | Fondasi aturan agen & dokumentasi | ✅ | AGENTS.md, CLAUDE.md, MASTER_PLAN, WORKLOG; tersinkron ke GitHub |
 | 2 | Definisi kebutuhan kalkulasi biaya paket | ⏳ | Belum ditentukan user |
 
 Tahap 2 dan seterusnya akan dirinci setelah user menjelaskan kebutuhan proyek.
