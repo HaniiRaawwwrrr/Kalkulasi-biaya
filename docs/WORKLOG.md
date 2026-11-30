@@ -19,6 +19,48 @@ Format entri:
 
 ---
 
+## 2026-11-30 — Pemahaman usulan, master plan, dan instal teknologi
+
+- **Agen:** Claude Code (Opus 5.5)
+- **Permintaan user:** Pahami PDF "Usulan Aplikasi Kalkulasi Biaya Paket Custom",
+  buat plan sesuai usulan, dan instal teknologi yang diperlukan.
+- **Yang dikerjakan:**
+  - Menyalin isi usulan ke `docs/usulan-aplikasi.md` sebagai spesifikasi produk.
+  - Menyusun ulang `docs/MASTER_PLAN.md`: 11 tahap dipetakan ke rencana
+    pelaksanaan usulan §9, kriteria PASS, dan 6 pertanyaan terbuka beserta
+    asumsi sementara.
+  - Menulis plan implementasi tahap 4 (mesin perhitungan) di
+    `docs/superpowers/plans/2026-11-30-mesin-perhitungan.md`; angka tes dihitung
+    dari contoh usulan §5 (total Rp6.882.000).
+  - Memasang Laravel 13.44 (`composer create-project`), Breeze 2.4 stack Blade
+    dengan Pest 5, dan barryvdh/laravel-dompdf 3.1. Tailwind 3, Alpine.js 3,
+    Vite 8 ikut dari Breeze.
+  - Menambah `compose.yaml` untuk MariaDB 11.4 di port 3307 (port 3306 dipakai
+    MariaDB sistem yang butuh sudo). `.env.example` diubah ke `mariadb`,
+    locale `id`. Migrasi bawaan berhasil di MariaDB.
+  - Menulis `README.md` (versi terpasang dan cara menjalankan).
+  - `AGENTS.md`: Aturan 0 ditambah langkah baca spesifikasi dan larangan
+    menjalankan `boost:install`.
+- **File:** seluruh kerangka Laravel (`app/`, `bootstrap/`, `config/`, `database/`,
+  `public/`, `resources/`, `routes/`, `storage/`, `tests/`, `composer.*`,
+  `package*.json`, dll.), `compose.yaml`, `README.md`, `AGENTS.md`,
+  `docs/usulan-aplikasi.md`, `docs/MASTER_PLAN.md`,
+  `docs/superpowers/plans/2026-11-30-mesin-perhitungan.md`, `docs/WORKLOG.md`
+- **Keputusan/asumsi:**
+  - `AGENTS.md`/`CLAUDE.md` bawaan skeleton Laravel 13 (instruksi memasang
+    Laravel Boost) dibuang agar tidak menimpa aturan paten; Boost tidak ada di usulan.
+  - `README.md` bawaan Laravel diganti README proyek.
+  - Database dev lewat Docker agar tidak perlu sudo; tes memakai SQLite in-memory
+    (bawaan `phpunit.xml`).
+  - Uang disimpan sebagai rupiah `int` dan persen sebagai basis poin di plan
+    mesin perhitungan, untuk menghindari salah pembulatan float.
+- **Verifikasi:** `php artisan migrate` di MariaDB berhasil; `php artisan test`
+  25 tes lulus (tes bawaan Breeze).
+- **Status git:** branch `feat/fondasi-laravel` → PR → merge.
+- **Tahap master plan:** Tahap 2 — selesai.
+
+---
+
 ## 2026-11-30 — Sinkronisasi pertama ke GitHub
 
 - **Agen:** Claude Code (Opus 5.5)
